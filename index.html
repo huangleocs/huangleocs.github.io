@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -30,14 +30,17 @@
             </div>
 
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#research">Research</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home" data-zh="首頁">Home</a></li>
+                <li><a href="#about" data-zh="關於我">About</a></li>
+                <li><a href="#education" data-zh="學歷">Education</a></li>
+                <li><a href="#experience" data-zh="經歷">Experience</a></li>
+                <li><a href="#research" data-zh="研究">Research</a></li>
+                <li><a href="#projects" data-zh="專案">Projects</a></li>
+                <li><a href="#skills" data-zh="技能">Skills</a></li>
+                <li><a href="#contact" data-zh="聯絡">Contact</a></li>
             </ul>
+
+            <button type="button" class="lang-toggle" aria-label="切換為中文">中文</button>
 
         </div>
 
@@ -51,7 +54,7 @@
 
             <div class="hero-text">
 
-                <p class="hello">
+                <p class="hello" data-zh="你好，我是">
                     Hello, I'm
                 </p>
 
@@ -59,22 +62,22 @@
                     Chi-Sheng Huang
                 </h1>
 
-                <h2>
+                <h2 data-zh="國立臺北大學資訊管理研究所學生">
                     Information Management Student from NTPU
                 </h2>
 
-                <p class="hero-description">
+                <p class="hero-description" data-zh="對資訊系統、會計、ERP、AI 與資料分析感興趣。">
                     Interested in Information Systems, Accounting,
                     ERP, AI and Data Analytics.
                 </p>
 
                 <div class="hero-buttons">
 
-                    <a href="#about" class="btn primary-btn">
+                    <a href="#about" class="btn primary-btn" data-zh="關於我">
                         About Me
                     </a>
 
-                    <a href="#projects" class="btn secondary-btn">
+                    <a href="#projects" class="btn secondary-btn" data-zh="我的專案">
                         My Projects
                     </a>
 
@@ -99,7 +102,7 @@
 
         <div class="container">
 
-            <h2 class="section-title">
+            <h2 class="section-title" data-zh="關於我">
                 About Me
             </h2>
 
@@ -107,14 +110,8 @@
 
                 <div class="about-text">
 
-                    <p>
-                        I am a Master's student in Information Management with a background in Information Management and Accounting. Currently serving as a Research Assistant at NTPU. I am passionate about RAG agents,  data-driven solutions , and financial accounting.
-
- 
-                    </p>
-
-                    <p>
-                       
+                    <p data-zh="我是資訊管理碩士生，具備資訊管理與會計背景，目前於國立臺北大學擔任研究助理。我對 RAG 代理、資料驅動的解決方案與財務會計充滿興趣。">
+                        I am a Master's student in Information Management with a background in Information Management and Accounting. Currently serving as a Research Assistant at NTPU. I am passionate about RAG agents, data-driven solutions, and financial accounting.
                     </p>
 
                 </div>
@@ -124,25 +121,25 @@
                     <div class="info-item">
                         <span>🎓</span>
                         <div>
-                            <strong>Education</strong>
-                            <p>Information Management</p>
-                            <p>Accounting</p>
+                            <strong data-zh="學歷">Education</strong>
+                            <p data-zh="資訊管理">Information Management</p>
+                            <p data-zh="會計">Accounting</p>
                         </div>
                     </div>
 
                     <div class="info-item">
                         <span>💻</span>
                         <div>
-                            <strong>Interest</strong>
-                            <p>AI / ERP / Information Systems</p>
+                            <strong data-zh="興趣">Interest</strong>
+                            <p data-zh="AI / ERP / 資訊系統">AI / ERP / Information Systems</p>
                         </div>
                     </div>
 
                     <div class="info-item">
                         <span>📊</span>
                         <div>
-                            <strong>Background</strong>
-                            <p>Information Management & Accounting</p>
+                            <strong data-zh="背景">Background</strong>
+                            <p data-zh="資訊管理與會計">Information Management & Accounting</p>
                         </div>
                     </div>
 
@@ -160,7 +157,7 @@
 
         <div class="container">
 
-            <h2 class="section-title">
+            <h2 class="section-title" data-zh="學歷">
                 Education
             </h2>
 
@@ -172,15 +169,15 @@
 
                     <div class="timeline-content">
 
-                        <span class="timeline-date">
+                        <span class="timeline-date" data-zh="2026 - 現在">
                             2026 - Current
                         </span>
 
-                        <h3>
+                        <h3 data-zh="國立臺北大學">
                             National Taipei University
                         </h3>
 
-                        <p>
+                        <p data-zh="資訊管理研究所">
                             Graduate Institute of Information Management
                         </p>
 
@@ -195,19 +192,19 @@
 
                     <div class="timeline-content">
 
-                        <span class="timeline-date">
+                        <span class="timeline-date" data-zh="學士">
                             Bachelor
                         </span>
 
-                        <h3>
+                        <h3 data-zh="東吳大學">
                             Soochow University
                         </h3>
 
-                        <p>
+                        <p data-zh="資訊管理學系">
                             Department of Computer Science and Information Management
                         </p>
                         
-                        <p>
+                        <p data-zh="雙主修會計學系">
                             Double major in Accounting
                         </p>
 
@@ -222,12 +219,102 @@
     </section>
 
 
-    <!-- ==================== Research ==================== -->
-    <section id="research" class="section">
+    <!-- ==================== Experience ==================== -->
+    <section id="experience" class="section">
 
         <div class="container">
 
-            <h2 class="section-title">
+            <h2 class="section-title" data-zh="經歷">
+                Experience
+            </h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-date" data-zh="2026/11 - 現在">
+                            2026/11 - Current
+                        </span>
+
+                        <h3 data-zh="學生負責人（Student Lead）">
+                            Student Lead
+                        </h3>
+
+                        <p>
+                            ML-ESG-2027
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-date" data-zh="2026/09 - 現在">
+                            2026/09 - Current
+                        </span>
+
+                        <h3 data-zh="計畫助理">
+                            Project Assistant
+                        </h3>
+
+                        <p>
+                            <a href="https://napai.ncu.edu.tw/" target="_blank" rel="noopener" data-zh="前瞻AI人培-智慧代理及實體AI課程推動計畫（NAPAI）">NAPAI: National Agentic &amp; Physical AI Initiative</a>
+                        </p>
+
+                        <p data-zh="教育部資訊及科技教育司">
+                            Department of Information and Technology Education, Ministry of Education
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-date">
+                            2026/09 - 2026/12
+                        </span>
+
+                        <h3 data-zh="研究助理">
+                            Research Assistant
+                        </h3>
+
+                        <p data-zh="AI CUP 2026 玉山人工智慧公開挑戰賽">
+                            AI CUP 2026 E.SUN AI Challenge
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==================== Research ==================== -->
+    <section id="research" class="section gray-section">
+
+        <div class="container">
+
+            <h2 class="section-title" data-zh="研究興趣">
                 Research Interests
             </h2>
 
@@ -239,11 +326,11 @@
                         🤖
                     </div>
 
-                    <h3>
+                    <h3 data-zh="人工智慧">
                         Artificial Intelligence
                     </h3>
 
-                    <p>
+                    <p data-zh="大型語言模型、NLP、RAG 與 AI 應用。">
                         Large Language Models, NLP, RAG
                         and AI applications.
                     </p>
@@ -257,11 +344,11 @@
                         🏢
                     </div>
 
-                    <h3>
+                    <h3 data-zh="ERP 與資訊系統">
                         ERP & Information Systems
                     </h3>
 
-                    <p>
+                    <p data-zh="企業資源規劃、資訊系統與企業流程。">
                         Enterprise Resource Planning,
                         information systems and business processes.
                     </p>
@@ -275,11 +362,11 @@
                         📈
                     </div>
 
-                    <h3>
+                    <h3 data-zh="會計資訊">
                         Accounting Information
                     </h3>
 
-                    <p>
+                    <p data-zh="會計、財務資訊、ESG 揭露與資訊科技。">
                         Accounting, financial information,
                         ESG disclosure and information technology.
                     </p>
@@ -293,11 +380,11 @@
                         🔍
                     </div>
 
-                    <h3>
+                    <h3 data-zh="資料分析">
                         Data Analytics
                     </h3>
 
-                    <p>
+                    <p data-zh="資料探勘、NLP、機器學習與財務資料分析。">
                         Data mining, NLP, machine learning
                         and financial data analysis.
                     </p>
@@ -312,11 +399,11 @@
 
 
     <!-- ==================== Projects ==================== -->
-    <section id="projects" class="section gray-section">
+    <section id="projects" class="section">
 
         <div class="container">
 
-            <h2 class="section-title">
+            <h2 class="section-title" data-zh="專案">
                 Projects
             </h2>
 
@@ -331,14 +418,37 @@
                         01
                     </div>
 
-                    <h3>
+                    <h3 data-zh="IMMFA 新住民協會 LINE Bot">
+                        LINE Bot for IMMFA
+                    </h3>
+
+                    <p data-zh="為新住民協會 IMMFA 製作的 LINE Bot，為 Agentic AI 課程的個人專題。">
+                        A LINE Bot for IMMFA, a new immigrants association in Taiwan. Individual project for a graduate course on agentic AI.
+                    </p>
+
+                    <div class="project-tags">
+
+                        <span>LINE Bot</span>
+                        <span>Agentic AI</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Project 2 -->
+                <div class="project-card">
+
+                    <div class="project-number">
+                        02
+                    </div>
+
+                    <h3 data-zh="LINE 政府服務聊天機器人">
                         LINE Government Service Chatbot
                     </h3>
 
-                    <p>
-                        建立整合政府服務資訊的 LINE Chatbot，
-                        透過 NLP、API 與資料庫整合，
-                        協助使用者快速找到政府服務。
+                    <p data-zh="建立整合政府服務資訊的 LINE Chatbot，透過 NLP、API 與資料庫整合，協助使用者快速找到政府服務。">
+                        A LINE chatbot that brings government service information together, using NLP, APIs and database integration to help users find services quickly.
                     </p>
 
                     <div class="project-tags">
@@ -353,35 +463,30 @@
                 </div>
 
 
-                <!-- Project 2 -->
+                <!-- Project 3 -->
                 <div class="project-card">
 
                     <div class="project-number">
-                        02
+                        03
                     </div>
 
-                    <h3>
+                    <h3 data-zh="財務資料分析">
                         Financial Data Analysis
                     </h3>
 
-                    <p>
-                        使用 Python 進行財務資料蒐集、
-                        資料清理與分析，探索資訊科技
-                        在財務與會計領域中的應用。
+                    <p data-zh="使用 Python 進行財務資料蒐集、資料清理與分析，探索資訊科技在財務與會計領域中的應用。">
+                        Collecting, cleaning and analyzing financial data with Python to explore how information technology applies to finance and accounting.
                     </p>
 
                     <div class="project-tags">
 
                         <span>Python</span>
-                        <span>Data Analysis</span>
+                        <span data-zh="資料分析">Data Analysis</span>
                         <span>SQL</span>
 
                     </div>
 
                 </div>
-
-
-                
 
             </div>
 
@@ -391,11 +496,11 @@
 
 
     <!-- ==================== Skills ==================== -->
-    <section id="skills" class="section">
+    <section id="skills" class="section gray-section">
 
         <div class="container">
 
-            <h2 class="section-title">
+            <h2 class="section-title" data-zh="技能">
                 Skills
             </h2>
 
@@ -404,7 +509,7 @@
 
                 <div class="skill-group">
 
-                    <h3>
+                    <h3 data-zh="程式語言">
                         Programming
                     </h3>
 
@@ -421,7 +526,7 @@
 
                 <div class="skill-group">
 
-                    <h3>
+                    <h3 data-zh="資料庫">
                         Database
                     </h3>
 
@@ -438,7 +543,7 @@
 
                 <div class="skill-group">
 
-                    <h3>
+                    <h3 data-zh="AI / 機器學習">
                         AI / Machine Learning
                     </h3>
 
@@ -469,11 +574,11 @@
 
         <div class="container contact-container">
 
-            <h2 class="section-title">
+            <h2 class="section-title" data-zh="聯絡">
                 Contact
             </h2>
 
-            <p>
+            <p data-zh="如果你對我的研究或專案有興趣，歡迎與我聯絡。">
                 Feel free to contact me if you are interested
                 in my research or projects.
             </p>
@@ -481,7 +586,7 @@
 
             <div class="contact-links">
 
-                <a href="mailto:julisonhuang@gmail.com">
+                <a href="mailto:julisonhuang@gmail.com" data-zh="電子郵件">
                     Email
                 </a>
 
@@ -505,7 +610,7 @@
     <!-- ==================== Footer ==================== -->
     <footer>
 
-        <p>
+        <p data-zh="© 2026 HCS. 版權所有。">
             © 2026 HCS. All Rights Reserved.
         </p>
 

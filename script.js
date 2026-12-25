@@ -108,3 +108,74 @@ window.addEventListener("scroll", function () {
 
 });
 
+
+/* =========================
+   中英文切換
+========================= */
+
+const langToggle = document.querySelector(".lang-toggle");
+
+const translatable = document.querySelectorAll("[data-zh]");
+
+translatable.forEach(function (element) {
+
+    element.dataset.en = element.textContent.trim();
+
+});
+
+function setLanguage(lang) {
+
+    translatable.forEach(function (element) {
+
+        element.textContent = element.dataset[lang];
+
+    });
+
+    document.documentElement.lang = lang === "zh" ? "zh-TW" : "en";
+
+    langToggle.textContent = lang === "zh" ? "EN" : "中文";
+
+    langToggle.setAttribute(
+        "aria-label",
+        lang === "zh" ? "Switch to English" : "切換為中文"
+    );
+
+}
+
+// 瀏覽器停用儲存功能時，切換仍可使用，只是不會記住選擇
+function readLanguage() {
+
+    try {
+        return localStorage.getItem("lang");
+    } catch (error) {
+        return null;
+    }
+
+}
+
+function saveLanguage(lang) {
+
+    try {
+        localStorage.setItem("lang", lang);
+    } catch (error) {
+        // 忽略
+    }
+
+}
+
+langToggle.addEventListener("click", function () {
+
+    const next =
+        document.documentElement.lang === "zh-TW" ? "en" : "zh";
+
+    setLanguage(next);
+
+    saveLanguage(next);
+
+});
+
+if (readLanguage() === "zh") {
+
+    setLanguage("zh");
+
+}
